@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from tradingagents.dataflows.interface import VENDOR_METHODS; print\\('tushare' in str\\(VENDOR_METHODS\\)\\)\")",
+      "Bash(python -m py_compile tradingagents/dataflows/interface.py)",
+      "Bash(pip install *)",
+      "Bash(python -c \"from tradingagents.dataflows.interface import VENDOR_METHODS; print\\('get_stock_data tushare:', 'get_Tushare_data_online' in str\\(VENDOR_METHODS.get\\('get_stock_data', {}\\)\\)\\)\")"
+    ]
+  }
+}
