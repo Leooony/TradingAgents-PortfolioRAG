@@ -12,7 +12,10 @@ config = DEFAULT_CONFIG.copy()
 ta = TradingAgentsGraph(debug=True, config=config)
 
 # forward propagate
-_, decision = ta.propagate("NVDA", "2024-05-10")
+symbol = input("Enter stock code (e.g., 000001, 600519): ")
+date = input("Enter date (format YYYY-MM-DD, e.g., 2024-05-10): ")
+
+_, decision = ta.propagate(symbol, date)
 print(decision)
 
 # Memorize mistakes and reflect
